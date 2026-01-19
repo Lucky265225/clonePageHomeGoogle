@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html, body{
+    height: 100%;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+}
+
+img{
+    height: 20px;
+    width: 20px;
+    object-fit: cover;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+}
+
+header{
+    margin: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#logo{
+    margin: 40px auto 20px auto;
+}
+
+#box-search{
+    border: 0.5px solid rgb(219, 218, 218);
+    border-radius: 30px;
+    width: 90%;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+#icon-web{
+    margin-right: auto;
+}
+
+#profile{
+    border-radius: 50%;
+}
+
+#suggestion{
+    margin: 20px;
+}
+
+#suggestion button{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    margin: 5px;
+}
+
+#offered{
+    margin: 20px auto 20px auto;
+    color: rgb(53, 53, 53);
+}
+
+span#language{
+    color: blue;
+    font-size: small;
+}
+
+footer{
+    margin-top: auto;
+}
+
+footer>div:not(:last-child){
+    border-bottom: 0.2px solid gray;
+}
+
+footer div{
+    background-color: rgb(241, 239, 239);
+    padding: 10px;
+}
+
+#footer-setting{
+    display: flex;
+    flex-direction: column;
+}
+
+#footer-right , #footer-left{
+    text-align: center;
+}
+
+@media (min-width: 430px){
+    #suggestion{
+        display: none;
+    }
+    #labtop-desktop-gmail{
+        display: none;
+    }
+    #labtop-desktop-lab{
+        display: none;
+    }
+}
+
+
+@media (min-width: 992px){
+    #phone-all{
+        display: none;
+    }
+    #phone-notification{
+        display: none;
+    }
+    #suggestion{
+        display: inline;
+    }
+    #labtop-desktop-gmail{
+        display: inline;
+    }
+    #labtop-desktop-lab{
+        display: inline;
+    }
+
+    header{
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+    }
+
+    #footer-setting{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+}
+
+
+@media (min-width: 1200px){
+
+}
